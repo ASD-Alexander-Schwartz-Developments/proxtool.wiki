@@ -1,3 +1,9 @@
+> **Archived page (January 2026)** describing the protocol of tag firmware **01.02.x**, as used by the
+> earlier proxtit-downloader-py scripts. Kept unchanged for reference. The current protocol (firmware
+> 02.00 and later, plus the differences to 01.02.x) is in
+> [docs/ble-protocol.md](https://github.com/ASD-Alexander-Schwartz-Developments/proxtool/blob/main/docs/ble-protocol.md);
+> see also [Older Firmware](Older-Firmware).
+
 # PRX (Proxtit) – Communication Protocol
 
 Proxtit tags implement BLE protocol with several services and chanracteristics:
